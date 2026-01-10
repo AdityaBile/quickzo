@@ -1,0 +1,27 @@
+quickzo/
+│
+├── src/
+│   ├── background/
+│   │   └── serviceWorker.ts
+│   │
+│   ├── content/
+│   │   ├── contentScript.ts
+│   │   ├── editorAdapter.ts
+│   │   └── aiPanel.ts
+│   │
+│   ├── popup/
+│   │   ├── popup.ts
+│   │   └── popup.html
+│   │
+│   ├── styles/
+│   │   ├── monokai-pro.css
+│   │   └── fonts.css
+│   │
+│   └── utils/
+│       └── messaging.ts
+│
+├── dist/          ← compiled JS goes here
+├── manifest.json
+├── tsconfig.json
+├── package.json
+└── .gitignore

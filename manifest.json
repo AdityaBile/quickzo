@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Quickzo",
+  "version": "0.1",
+  "description": "Theme, AI assistant and productivity tools for Salesforce Developer Console",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://*.salesforce.com/*", "https://*.force.com/*"],
+  "background": {
+    "service_worker": "dist/background/serviceWorker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.salesforce.com/*"],
+      "js": ["dist/content/contentScript.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html"
+  }
+}
